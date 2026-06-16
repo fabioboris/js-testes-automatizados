@@ -4,6 +4,6 @@
     "cypress:run": "cypress run"
   },
   "devDependencies": {
-    "cypress": "^7.4.0"
+    "cypress": "^15.17.0"
   }
 }
